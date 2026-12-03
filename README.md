@@ -1,5 +1,10 @@
 # BOSH VirtualBox CPI
 
+> [!WARNING]
+> **This repository is deprecated.** Per the [RFC-0067: Deprecate the Warden & VirtualBox CPIs](https://github.com/cloudfoundry/community/blob/main/toc/rfc/rfc-0067-deprecate-warden-vbox-cpis.md),
+> no new releases will be cut after **2027-03-03**, and the repository will then be archived.
+> Please migrate to the [Docker CPI](https://github.com/cloudfoundry/bosh-docker-cpi-release).
+
 The BOSH VirtualBox CPI allows BOSH to manage *multiple* VirtualBox VMs/disks.
 
 - [Download VirtualBox 5+](https://www.virtualbox.org/wiki/Downloads)
